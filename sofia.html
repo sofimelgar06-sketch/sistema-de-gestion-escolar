@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Inteligente de Gestión Escolar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px 2px;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        .btn-danger {
+            background-color: #e74c3c;
+        }
+        .btn-danger:hover {
+            background-color: #c0392b;
+        }
+        .btn-success {
+            background-color: #2ecc71;
+        }
+        .btn-success:hover {
+            background-color: #27ae60;
+        }
+        .panel-pruebas {
+            margin-top: 20px;
+            padding: 15px;
+            background: #eef2f7;
+            border-radius: 6px;
+        }
+        .pantalla {
+            margin-top: 20px;
+            padding: 15px;
+            background: #2c3e50;
+            color: #ecf0f1;
+            border-radius: 6px;
+            white-space: pre-line;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Sistema Inteligente de Gestión Escolar</h1>
+    
+    <h2>1. Registro del Estudiante</h2>
+    <div class="form-group">
+        <label for="nombre">Nombre Completo:</label>
+        <input type="text" id="nombre" placeholder="Ej. Juan Perez">
+    </div>
+    <div class="form-group">
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" placeholder="Ej. 15">
+    </div>
+    <div class="form-group">
+        <label for="grado">Grado:</label>
+        <input type="text" id="grado" placeholder="Ej. Quinto Bachillerato">
+    </div>
+    <div class="form-group">
+        <label for="curso">Curso:</label>
+        <input type="text" id="curso" placeholder="Ej. Computacion">
+    </div>
+    <button onclick="ejecutarPrueba1()">Registrar Estudiante (Prueba 1)</button>
+
+    <hr>
+
+    <h2>2. Gestión de Notas</h2>
+    <div class="form-group">
+        <label for="nota">Ingresar Nota:</label>
+        <input type="number" id="nota" placeholder="Ej. 85">
+    </div>
+    <button class="btn-success" onclick="ejecutarPrueba2()">Agregar Nota (Prueba 2 / push)</button>
+    <button class="btn-danger" onclick="ejecutarPrueba3()">Eliminar Última Nota (Prueba 3 / pop)</button>
+
+    <hr>
+
+    <div class="panel-pruebas">
+        <h2>3. Panel de Pruebas Automáticas y Métodos</h2>
+        <button onclick="ejecutarPrueba4y5()">Calcular Promedio y Aprobación (Pruebas 4 y 5)</button>
+        <button onclick="ejecutarPrueba6()">Ordenar Notas (Prueba 6 / sort)</button>
+        <button onclick="ejecutarPrueba7()">Manipular Texto (Prueba 7 / toUpperCase)</button>
+        <button onclick="ejecutarPrueba8()">Extraer Texto (Prueba 8 / substring)</button>
+        <button onclick="ejecutarPrueba9()">Buscar Texto (Prueba 9 / indexOf)</button>
+        <button onclick="ejecutarPrueba10()">Mostrar Fecha Actual (Prueba 10 / Date)</button>
+        <button onclick="ejecutarPrueba11()">Arreglo a Texto (Prueba 11 / join)</button>
+        <button onclick="ejecutarPrueba12()">División de Texto (Prueba 12 / split)</button>
+    </div>
+
+    <h2>Resultados en Pantalla (Requerimientos Visuales)</h2>
+    <div id="pantallaSistema" class="pantalla">
+        El sistema está listo. Ingrese los datos del estudiante para comenzar...
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
